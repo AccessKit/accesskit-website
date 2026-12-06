@@ -23,7 +23,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      ZOLA_VERSION: 0.19.2
+      ZOLA_VERSION: 0.23.6
     steps:
       - name: Install zola
         run: |
