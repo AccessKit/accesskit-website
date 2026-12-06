@@ -3,15 +3,15 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>{% if page.title %}{{page.title}} - {{config.title}}{% else %}{{config.title}}: {{config.description}}{% endif %}</title>
-        <meta property="og:title" content="{% if page.title %}{{page.title}}{% else %}{{config.title}}{% endif %}">
+        <title>{% if page is defined and page.title %}{{page.title}} - {{config.title}}{% else %}{{config.title}}: {{config.description}}{% endif %}</title>
+        <meta property="og:title" content="{% if page is defined and page.title %}{{page.title}}{% else %}{{config.title}}{% endif %}">
         <meta property="og:locale" content="en_US">
-        <meta name="description" content="{% if page.title %}{{page.title}}{% else %}{{config.description}}{% endif %}">
-        <meta property="og:description" content="{% if page.title %}{{page.title}}{% else %}{{config.description}}{% endif %}">
+        <meta name="description" content="{% if page is defined and page.title %}{{page.title}}{% else %}{{config.description}}{% endif %}">
+        <meta property="og:description" content="{% if page is defined and page.title %}{{page.title}}{% else %}{{config.description}}{% endif %}">
         <meta property="og:site_name" content="{{config.title}}">
         <meta property="og:type" content="website">
         <meta name="twitter:card" content="summary">
-        <meta property="twitter:title" content="{% if page.title %}{{page.title}}{% else %}{{config.title}}{% endif %}">
+        <meta property="twitter:title" content="{% if page is defined and page.title %}{{page.title}}{% else %}{{config.title}}{% endif %}">
         <link rel="stylesheet" href="/main.css">
         {% if config.generate_feeds %}
         <link type="application/atom+xml" rel="alternate" href="/atom.xml" title="{{config.title}}">
