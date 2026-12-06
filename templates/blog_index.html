@@ -6,7 +6,7 @@
     {% for page in section.pages %}
     <li>
         <h2 class="list-post-title"><a href="{{ page.permalink | safe }}">{{ page.title }}</a></h2>
-        <div class="list-post-date"> {{ page.date | date(format="%B %-d, %Y") }}</div>
+        <div class="list-post-date"> {{ page.date | date(format="%-d %B %Y") }}</div>
         {% if page.authors %}
         <div class="list-post-authors"> {{page.authors | join(sep=", ")}} </div>
         {% endif %}
